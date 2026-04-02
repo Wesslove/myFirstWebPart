@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.21.1",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "premier-webpart",
+    "libraryId": "266ca0ed-7c07-429e-926b-3e9c43a85524",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "premier-webpart",
+    "solutionShortDescription": "premier-webpart description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "premier-webpart-client-side-solution",
+    "id": "266ca0ed-7c07-429e-926b-3e9c43a85524",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "premier-webpart description"
+      },
+      "longDescription": {
+        "default": "premier-webpart description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "premier-webpart Feature",
+        "description": "The feature that activates elements of the premier-webpart solution.",
+        "id": "10e90bf3-2b01-4db5-8865-0a3ddd914802",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/premier-webpart.sppkg"
+  }
+}
